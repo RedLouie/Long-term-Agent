@@ -1,0 +1,4 @@
+# Exclude Django HTML templates from GitHub Linguist language statistics
+# so Python is accurately detected as the primary language of this repository.
+**/templates/*.html linguist-vendored
+*.html linguist-detectable=false
